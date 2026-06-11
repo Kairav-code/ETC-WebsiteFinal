@@ -1,0 +1,97 @@
+Import this existing website project and CONTINUE BUILDING IT.
+
+Do not redesign from scratch.
+Do not replace the existing landing page.
+Preserve all animations, transitions, colors, typography, and structure exactly as they currently exist.
+
+This website is for:
+
+EXPRESSIONS THEATRE CLUB
+Delhi Public School R.K. Puram
+
+Current state already exists:
+- Cinematic landing page
+- Closed crimson velvet curtains
+- Smooth cloth-like curtain opening animation
+- Curtains reveal a theatrical stage
+- Hero text:
+  EXPRESSIONS
+  THEATRE CLUB
+- Tagline:
+  “Respect the Stage and the Stage will Respect You”
+- Premium theatrical aesthetic
+
+Your task:
+
+1. Import and preserve the existing website.
+2. Fix any broken references automatically.
+3. Ensure preview works.
+4. Continue building BELOW the existing landing experience.
+
+DO NOT change the landing animation.
+
+After clicking:
+[ Enter the Story ]
+
+the user should smoothly transition into the website content.
+
+Add:
+
+HEADER
+- Sticky header appears after entering the website
+- Transparent initially
+- Becomes subtle black with gold accents while scrolling
+- Left:
+  ETC logo placeholder
+  EXPRESSIONS THEATRE CLUB
+- Right:
+  About Us
+  Achievements
+  Theatron
+  PKM
+  Mentor
+  Clan
+  Contact
+- Clicking logo returns smoothly to curtain landing
+
+Build ONLY SECTION 1:
+
+ABOUT US
+
+Layout:
+- Full-width premium section
+- Continue existing theatrical visual language
+- Deep black background
+- Very subtle crimson gradients
+- Thin gold accents
+
+Content structure:
+
+Small heading:
+WHO ARE WE?
+
+Main statement:
+Expressions Theatre Club is more than performances.
+
+It is a place where stories are created, voices are discovered, and moments become unforgettable.
+
+From productions and performances to creative expression and stagecraft, the club creates experiences that stay long after the curtains close.
+
+We create.
+We perform.
+We inspire.
+
+Layout:
+Left → text
+Right → large visual area for future rehearsal/performance imagery
+
+Animations:
+- Smooth fade in
+- Elegant timing
+- No cards flying in
+- No startup-style UI
+
+Do not build any later sections yet.
+
+Goal:
+Make the website feel like a premium theatre experience.
