@@ -3,6 +3,7 @@ import {
   motion,
   AnimatePresence,
   useInView,
+  type Variants,
 } from "framer-motion";
 import img2025Stage      from "@assets/WhatsApp_Image_2026-06-08_at_22.54.29_(1)_1780939519112.jpeg";
 import img2025ResIpsa    from "@assets/WhatsApp_Image_2026-06-08_at_22.54.30_1780939519111.jpeg";
@@ -624,7 +625,7 @@ export default function TheatronEditions() {
   const activeEdition = editions.find((e) => e.year === activeYear)!;
   const hasContent = activeEdition.paras.length > 0;
 
-  const contentVariants = {
+  const contentVariants: Variants = {
     enter: (d: number) => ({ opacity: 0, x: d > 0 ? 60 : -60 }),
     center: { opacity: 1, x: 0, transition: { duration: 0.65, ease: [0.22, 1, 0.36, 1] } },
     exit: (d: number) => ({ opacity: 0, x: d > 0 ? -60 : 60, transition: { duration: 0.4, ease: [0.4, 0, 1, 0.6] } }),

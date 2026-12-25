@@ -1,7 +1,7 @@
 import { useRef } from "react";
-import { motion, useInView } from "framer-motion";
+import { motion, useInView, type Variants } from "framer-motion";
 
-const fadeUp = {
+const fadeUp: Variants = {
   hidden: { opacity: 0, y: 32 },
   visible: (delay: number) => ({
     opacity: 1,
@@ -10,7 +10,7 @@ const fadeUp = {
   }),
 };
 
-const lineReveal = {
+const lineReveal: Variants = {
   hidden: { scaleX: 0, opacity: 0 },
   visible: {
     scaleX: 1,

@@ -1,16 +1,16 @@
 import { useRef, useState } from "react";
-import { motion, useInView, AnimatePresence } from "framer-motion";
+import { motion, useInView, AnimatePresence, type Variants } from "framer-motion";
 import TheatronEditions from "@/components/TheatronEditions";
 
 /* ── Animation variants ── */
-const fadeUp = {
+const fadeUp: Variants = {
   hidden: { opacity: 0, y: 36 },
   visible: (d: number) => ({
     opacity: 1, y: 0,
     transition: { duration: 1.1, ease: [0.22, 1, 0.36, 1], delay: d },
   }),
 };
-const lineReveal = {
+const lineReveal: Variants = {
   hidden: { scaleX: 0, opacity: 0 },
   visible: { scaleX: 1, opacity: 1, transition: { duration: 1.6, ease: [0.22, 1, 0.36, 1] } },
 };

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { motion, AnimatePresence, useInView } from "framer-motion";
+import { motion, AnimatePresence, useInView, type Variants } from "framer-motion";
 
 /* ── Gallery images — PKM 2024 ── */
 import img24Detective   from "@assets/WhatsApp_Image_2026-06-09_at_22.37.00_(3)_1781061135375.jpeg";
@@ -41,14 +41,14 @@ type PKMEdition = {
 };
 
 /* ── Design tokens ── */
-const fadeUp = {
+const fadeUp: Variants = {
   hidden: { opacity: 0, y: 32 },
   visible: (d: number) => ({
     opacity: 1, y: 0,
     transition: { duration: 1.1, ease: [0.22, 1, 0.36, 1], delay: d },
   }),
 };
-const lineReveal = {
+const lineReveal: Variants = {
   hidden: { scaleX: 0, opacity: 0 },
   visible: { scaleX: 1, opacity: 1, transition: { duration: 1.6, ease: [0.22, 1, 0.36, 1] } },
 };
